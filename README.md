@@ -21,6 +21,7 @@
 | `week11/` | 11주차 실습 파일 (`customer.sql`, `pitfalls.sql`) |
 | `week12/` | 12주차 실습 파일 (`cards.sql`: 대시보드 카드 세 장을 SQL로. 더 볼 파일: `dashboard.sql`, `app_base.py`) |
 | `week13/` | 13주차 실습 파일 (`decompose.sql`: 매출을 결제 건수와 건당 금액으로 나누기, `segment.sql`: 매출 변화를 상권 구분별로 나누기). `내작업/w13_decompose.sql`, `내작업/w13_segment.sql`로 복사해서 씁니다 |
+| `week14/` | 14주차 실습 파일 (`story.sql`: 보고서의 근거 숫자 세 개, `보고서_틀.md`: 보고서 1쪽 틀, `place.sql`: 입지 제안에 쓸 상권별 숫자). `내작업/w14_story.sql`, `내작업/w14_보고서.md`, `내작업/w14_place.sql`로 복사해서 씁니다 |
 | `내작업/` | 여러분이 만든 파일을 두는 곳 |
 
 ## 설치된 도구 (codespace를 만들 때 자동 설치)
